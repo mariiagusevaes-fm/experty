@@ -389,7 +389,7 @@ button{font-family:var(--sans);cursor:pointer}
     <a href="/" class="nav-logo"><span class="nav-logo-text">Experty</span><span class="nav-logo-dot">.</span><span class="nav-logo-es">es</span></a>
     <a href="/" style="font-size:13px;color:var(--ink-light)">← Все специалисты</a>
     <a href="/realestate/" style="font-size:13px;color:var(--ink-light);white-space:nowrap">Недвижимость</a>
-    <button class="nav-cta" onclick="openModal()">Найти фотографа</button>
+    <button class="nav-cta" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Смотреть фотографов</button>
   </div>
 </nav>
 
@@ -492,7 +492,7 @@ button{font-family:var(--sans);cursor:pointer}
   </div>
 </section>
 
-<section class="specialists-section">
+<section class="specialists-section" id="specialists">
   <div class="specialists-inner">
     <div class="sec-label">Специалисты платформы</div>
     <h2 class="sec-title">Фотографы<br><em>на Experty.es</em></h2>
@@ -575,8 +575,8 @@ button{font-family:var(--sans);cursor:pointer}
 <section class="cta-sec">
   <div style="max-width:600px;margin:0 auto;padding:0 20px">
     <h2>Не знаете к кому<br><em>обратиться?</em></h2>
-    <p>Напишите нам — поможем подобрать подходящего специалиста под вашу ситуацию.</p>
-    <button class="btn-gold" onclick="openModal()">Помогите выбрать →</button>
+    <p>Посмотрите фотографов на платформе — все контакты открыты, можно написать напрямую.</p>
+    <button class="btn-gold" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Смотреть фотографов →</button>
   </div>
 </section>
 
@@ -599,29 +599,6 @@ button{font-family:var(--sans);cursor:pointer}
   </div>
 </footer>
 
-<!-- MODAL НАЙТИ -->
-<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
-  <div class="modal">
-    <button class="modal-close" onclick="closeModal()">✕</button>
-    <div class="modal-title">Помочь с выбором</div>
-    <div class="modal-sub">Расскажите о ситуации — подберём фотографа</div>
-    <form id="modal-form" action="https://formspree.io/f/mbdvdyjw" method="POST">
-      <input type="hidden" name="type" value="help-fotograf"><input type="hidden" name="_subject" value="Заявка с сайта: ищут фотографа">
-      <div class="form-field"><label>Имя</label><input type="text" name="name" placeholder="Александра" required></div><div class="form-field"><label>Email <span style="font-weight:400;font-style:italic;color:var(--ink-light)">(необязательно)</span></label><input type="email" name="email" placeholder="you@email.com"></div>
-      <div class="form-field"><label>Номер телефона (WhatsApp)</label><input type="tel" name="contact" inputmode="tel" placeholder="+34 600 000 000" pattern="[0-9+\s\-()]{7,20}" title="Введите номер телефона, например +34 600 000 000" required></div>
-      <div class="form-field"><label>Ситуация</label><textarea name="message" placeholder="Расскажите коротко..."></textarea></div>
-      <button type="submit" class="form-submit" id="modal-sub">Отправить →</button>
-      <div id="modal-suc" style="display:none;margin-top:10px;padding:12px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:13px;color:#166534">✓ Отлично! Свяжемся в ближайшее время.</div>
-    </form>
-    <div class="modal-div">или напрямую</div>
-    <div class="msg-row">
-      <a href="https://wa.me/34685093534?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Experty.es" target="_blank" class="msg-btn"><span class="msg-icon">💬</span><span class="msg-label">WhatsApp</span></a>
-      <a href="https://t.me/infoaccount1" target="_blank" class="msg-btn"><span class="msg-icon">✈️</span><span class="msg-label">Telegram</span></a>
-      <a href="mailto:info@experty.es" class="msg-btn"><span class="msg-icon">✉️</span><span class="msg-label">Email</span></a>
-    </div>
-  </div>
-</div>
-
 <!-- MODAL РАЗМЕСТИТЬСЯ -->
 <div class="modal-overlay" id="modal-spec" onclick="if(event.target===this)closeModalSpec()">
   <div class="modal">
@@ -641,12 +618,9 @@ button{font-family:var(--sans);cursor:pointer}
 
 <script>
 function toggleFaq(btn){const item=btn.closest('.faq-item');const open=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(el=>el.classList.remove('open'));if(!open)item.classList.add('open');}
-function openModal(){document.getElementById('modal').classList.add('open');document.body.style.overflow='hidden';}
-function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow='';}
 function openModalSpec(){document.getElementById('modal-spec').classList.add('open');document.body.style.overflow='hidden';}
 function closeModalSpec(){document.getElementById('modal-spec').classList.remove('open');document.body.style.overflow='';}
 function handleForm(fId,sbId,sucId){const f=document.getElementById(fId);if(!f)return;f.addEventListener('submit',async e=>{e.preventDefault();const sb=document.getElementById(sbId);sb.textContent='Отправляем...';sb.disabled=true;try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});if(r.ok){document.getElementById(sucId).style.display='block';f.reset();sb.textContent='Отправлено ✓';}else throw new Error();}catch{sb.textContent='Отправить →';sb.disabled=false;}});}
-handleForm('modal-form','modal-sub','modal-suc');
 handleForm('spec-form','spec-sub','spec-suc');
 </script>
 </body>
