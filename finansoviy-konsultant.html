@@ -282,7 +282,7 @@ button{font-family:var(--sans);cursor:pointer}
     <a href="/" class="nav-logo"><span class="nav-logo-text">Experty</span><span class="nav-logo-dot">.</span><span class="nav-logo-es">es</span></a>
     <a href="/" style="font-size:13px;color:var(--ink-light)">← Все специалисты</a>
     <a href="/realestate/" style="font-size:13px;color:var(--ink-light);white-space:nowrap">Недвижимость</a>
-    <button class="nav-cta" onclick="openModal()">Найти консультанта</button>
+    <button class="nav-cta" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Смотреть консультантов</button>
   </div>
 </nav>
 
@@ -385,7 +385,7 @@ button{font-family:var(--sans);cursor:pointer}
   </div>
 </section>
 
-<section class="specialists-section">
+<section class="specialists-section" id="specialists">
   <div class="specialists-inner">
     <div class="sec-label">Специалисты платформы</div>
     <h2 class="sec-title">Финансовые консультанты<br><em>на Experty.es</em></h2>
