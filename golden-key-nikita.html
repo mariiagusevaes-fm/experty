@@ -137,8 +137,6 @@ button{font-family:var(--sans);cursor:pointer}
 .contact-link{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink);text-decoration:none;padding:10px 12px;background:var(--bg-alt);border-radius:8px;transition:background .2s}
 .contact-link:hover{background:var(--bg)}
 .contact-link-icon{font-size:18px;flex-shrink:0}
-.sidebar-cta{width:100%;background:var(--gold);color:var(--ink);border:none;border-radius:8px;padding:14px;font-size:14px;font-weight:600;cursor:pointer}
-.sidebar-cta:hover{opacity:.85}
 .footer{border-top:1px solid var(--rule);background:var(--bg-alt);padding:20px 0}
 .footer-inner{max-width:1200px;margin:0 auto;padding:0 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .footer-logo{font-family:var(--serif);font-size:17px}
@@ -146,7 +144,7 @@ button{font-family:var(--sans);cursor:pointer}
 .footer-copy{font-size:12px;color:var(--ink-light)}
 @media(max-width:1280px){.nav-inner,.profile-content,.stats-bar-inner,.footer-inner{padding-left:32px;padding-right:32px}.profile-hero-inner{padding-left:32px;padding-right:32px}}
 @media(max-width:1024px){.profile-content-inner{grid-template-columns:1fr}.profile-sidebar{position:static}}
-@media(max-width:768px){.nav-inner,.profile-content,.stats-bar-inner,.footer-inner{padding-left:20px;padding-right:20px}.profile-hero-inner{padding-left:20px;padding-right:20px;padding-top:32px}.stats-bar-inner{grid-template-columns:repeat(2,1fr)}.profile-content-inner{padding:32px 0 48px}.profile-actions{flex-direction:column;align-items:center}.btn-primary,.btn-outline{width:100%;text-align:center}.footer-inner{flex-direction:column;text-align:center}}
+@media(max-width:768px){.nav-inner,.profile-content,.stats-bar-inner,.footer-inner{padding-left:20px;padding-right:20px}.profile-hero-inner{padding-left:20px;padding-right:20px;padding-top:32px}.stats-bar-inner{grid-template-columns:repeat(2,1fr)}.profile-content-inner{padding:32px 0 48px}.profile-actions{flex-direction:column;align-items:center}.btn-primary,.btn-outline{width:100%;text-align:center}.footer-inner{flex-direction:column;text-align:center}.help-grid{grid-template-columns:1fr!important}}
 @media(max-width:390px){.profile-name{font-size:26px}.profile-photo{width:120px;height:120px}.nav-cta{font-size:11px;padding:8px 12px}}
 </style>
 </head>
@@ -198,7 +196,7 @@ button{font-family:var(--sans);cursor:pointer}
 
       <div class="content-block">
         <h2 class="block-title">Чем могу помочь</h2>
-        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
+        <div class="help-grid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px">
           <div style="display:flex;gap:10px;padding:14px 16px;background:var(--bg-alt);border:1px solid var(--rule);border-radius:8px"><span style="color:var(--gold);font-weight:700;flex-shrink:0">✓</span><span style="font-size:13px;color:var(--ink-mid)">Продажа недвижимости</span></div>
           <div style="display:flex;gap:10px;padding:14px 16px;background:var(--bg-alt);border:1px solid var(--rule);border-radius:8px"><span style="color:var(--gold);font-weight:700;flex-shrink:0">✓</span><span style="font-size:13px;color:var(--ink-mid)">Аренда жилья</span></div>
           <div style="display:flex;gap:10px;padding:14px 16px;background:var(--bg-alt);border:1px solid var(--rule);border-radius:8px"><span style="color:var(--gold);font-weight:700;flex-shrink:0">✓</span><span style="font-size:13px;color:var(--ink-mid)">Инвестиции в недвижимость</span></div>
@@ -324,7 +322,6 @@ button{font-family:var(--sans);cursor:pointer}
           <a href="/realestate/" style="font-size:13px;color:var(--ink);line-height:1.4">🏠 Полный сервис по недвижимости Experty.es</a>
         </div>
       </div>
-      <button class="sidebar-cta" onclick="document.getElementById('review-form').scrollIntoView({behavior:'smooth'})">Записаться бесплатно →</button>
       <p style="font-size:12px;color:var(--ink-light);text-align:center;margin-top:8px">Первая консультация — бесплатно</p>
     </div>
   </div>
