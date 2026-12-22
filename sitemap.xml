@@ -239,11 +239,29 @@
 
   <url>
     <loc>https://experty.es/investitsii-v-ispanii</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/investitsii-v-ispanii"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/investitsii-v-ispanii"/>
+  </url>
+
+  <url>
+    <loc>https://experty.es/kuplya-prodazha-biznesa</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/kuplya-prodazha-biznesa"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/kuplya-prodazha-biznesa"/>
+  </url>
+
+  <url>
+    <loc>https://experty.es/pokupka-i-prodazha-biznesa-v-ispanii</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/pokupka-i-prodazha-biznesa-v-ispanii"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/pokupka-i-prodazha-biznesa-v-ispanii"/>
   </url>
 
   <url>
