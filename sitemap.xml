@@ -22,7 +22,7 @@
 
   <url>
     <loc>https://experty.es/vse-kategorii</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/vse-kategorii"/>
@@ -49,11 +49,20 @@
 
   <url>
     <loc>https://experty.es/fizioterapiya-i-massazh-v-ispanii</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/fizioterapiya-i-massazh-v-ispanii"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/fizioterapiya-i-massazh-v-ispanii"/>
+  </url>
+
+  <url>
+    <loc>https://experty.es/sportivnaya-fizioterapiya-i-reabilitatsiya</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/sportivnaya-fizioterapiya-i-reabilitatsiya"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/sportivnaya-fizioterapiya-i-reabilitatsiya"/>
   </url>
 
   <url>
