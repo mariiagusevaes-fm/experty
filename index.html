@@ -813,31 +813,12 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
 
     <h3 class="articles-group-title">Медицина и здоровье</h3>
+    <p class="articles-sub-label">Общая медицина</p>
     <div class="articles-grid">
       <a href="medicina-v-ispanii-s-nulya" class="article-card">
         <span class="article-card-icon">🏥</span>
         <h3 class="article-card-title">Медицина в Испании с нуля</h3>
         <p class="article-card-desc">SIP и частная страховка, скорая, госпитализация, МРТ, онкология и кто платит при ДТП</p>
-      </a>
-      <a href="beremennost-i-rody-v-ispanii" class="article-card">
-        <span class="article-card-icon">🤰</span>
-        <h3 class="article-card-title">Беременность и роды в Испании</h3>
-        <p class="article-card-desc">Кто ведёт беременность по SIP, план родов и разница между гос. и частными родами</p>
-      </a>
-      <a href="doula-v-ispanii" class="article-card">
-        <span class="article-card-icon">🤱</span>
-        <h3 class="article-card-title">Доула в Испании</h3>
-        <p class="article-card-desc">Доула или муж, что показывают исследования и сколько это реально стоит</p>
-      </a>
-      <a href="grudnoe-vskarmlivanie-v-ispanii" class="article-card">
-        <span class="article-card-icon">👶</span>
-        <h3 class="article-card-title">Ребёнок родился в Испании</h3>
-        <p class="article-card-desc">Документы, резиденция, выплаты, врачи — что оформить в первые месяцы</p>
-      </a>
-      <a href="pediatr-i-privivki-v-ispanii" class="article-card">
-        <span class="article-card-icon">👶</span>
-        <h3 class="article-card-title">Педиатр и прививки</h3>
-        <p class="article-card-desc">Полный календарь вакцинации 2026 года и донаваксинация при переезде</p>
       </a>
       <a href="stomatologiya-v-ispanii" class="article-card">
         <span class="article-card-icon">🦷</span>
@@ -859,6 +840,32 @@ document.addEventListener('DOMContentLoaded', function() {
         <h3 class="article-card-title">Лекарства и аптеки</h3>
         <p class="article-card-desc">Почему в Carrefour лекарств не купить, как искать аналог по действующему веществу</p>
       </a>
+    </div>
+    <p class="articles-sub-label">Беременность, роды и первый год</p>
+    <div class="articles-grid">
+      <a href="beremennost-i-rody-v-ispanii" class="article-card">
+        <span class="article-card-icon">🤰</span>
+        <h3 class="article-card-title">Беременность и роды в Испании</h3>
+        <p class="article-card-desc">Кто ведёт беременность по SIP, план родов и разница между гос. и частными родами</p>
+      </a>
+      <a href="doula-v-ispanii" class="article-card">
+        <span class="article-card-icon">🤱</span>
+        <h3 class="article-card-title">Доула в Испании</h3>
+        <p class="article-card-desc">Доула или муж, что показывают исследования и сколько это реально стоит</p>
+      </a>
+      <a href="grudnoe-vskarmlivanie-v-ispanii" class="article-card">
+        <span class="article-card-icon">👶</span>
+        <h3 class="article-card-title">Ребёнок родился в Испании</h3>
+        <p class="article-card-desc">Документы, резиденция, выплаты, врачи — что оформить в первые месяцы</p>
+      </a>
+      <a href="pediatr-i-privivki-v-ispanii" class="article-card">
+        <span class="article-card-icon">👶</span>
+        <h3 class="article-card-title">Педиатр и прививки</h3>
+        <p class="article-card-desc">Полный календарь вакцинации 2026 года и донаваксинация при переезде</p>
+      </a>
+    </div>
+    <p class="articles-sub-label">Спортивная медицина и реабилитация</p>
+    <div class="articles-grid">
       <a href="fizioterapiya-i-massazh-v-ispanii" class="article-card">
         <span class="article-card-icon">💆</span>
         <h3 class="article-card-title">Физиотерапия и лечебный массаж</h3>
@@ -929,6 +936,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <style>
 .articles-group-title{font-family:var(--serif);font-size:18px;font-weight:500;color:var(--ink);margin:40px 0 16px}
+.articles-sub-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:24px 0 10px}
+.articles-sub-label:first-of-type{margin-top:4px}
 .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:8px}
 .article-card{display:flex;flex-direction:column;gap:6px;padding:22px 20px;background:var(--white);border:1px solid var(--rule);border-radius:12px;text-decoration:none;transition:all .2s}
 .article-card:hover{border-color:var(--gold);transform:translateY(-2px)}
