@@ -1,0 +1,81 @@
+# Experty.es
+
+> Каталог проверенных русскоязычных специалистов в Испании (юристы, бухгалтеры, риелторы, врачи, психологи и другие) и справочник по переезду, ВНЖ, налогам, недвижимости, медицине и бизнесу в Испании для русскоязычной аудитории. Контент на русском языке, часть страниц дублирована на испанском.
+
+## Категории специалистов
+- [Юристы](https://experty.es/yurist)
+- [Бухгалтеры](https://experty.es/buhgalter)
+- [Риелторы](https://experty.es/rieltor)
+- [Врачи](https://experty.es/vrach)
+- [Психологи](https://experty.es/psiholog)
+- [Логопеды](https://experty.es/logoped)
+- [Массаж](https://experty.es/massazh)
+- [Доула и специалисты по ГВ](https://experty.es/gv-doula)
+- [Финансовые консультанты](https://experty.es/finansoviy-konsultant)
+- [Страховые агенты](https://experty.es/strahovoy-agent)
+- [Дизайнеры](https://experty.es/dizayner)
+- [Репетиторы](https://experty.es/repetitor)
+- [Мастера красоты](https://experty.es/master-krasoty)
+- [Тренеры](https://experty.es/trener)
+- [Няни](https://experty.es/nyanya)
+- [Клининг](https://experty.es/klining)
+- [Мастера на дом](https://experty.es/master-na-dom)
+- [Автоспециалисты](https://experty.es/avto)
+- [Фотографы](https://experty.es/fotograf)
+- [Все категории](https://experty.es/vse-kategorii)
+
+## ВНЖ, переезд и работа
+- [Какой ВНЖ выбрать](https://experty.es/vnzh-v-ispanii)
+- [Autónomo — альтернатива поиску работы](https://experty.es/autonomo-v-ispanii)
+- [Гражданство Испании](https://experty.es/grazhdanstvo-v-ispanii)
+- [Трудоустройство в Испании](https://experty.es/trudoustroystvo-v-ispanii)
+- [Омологация диплома в Испании](https://experty.es/priznanie-diploma-v-ispanii)
+
+## Налоги и финансы
+- [Как перевести деньги в Испанию](https://experty.es/perevod-deneg-v-ispaniyu)
+- [IRPF и Renta в Испании](https://experty.es/irpf-renta-v-ispanii)
+- [Зарубежные счета и имущество (Modelo 720)](https://experty.es/modelo-720-ispaniya)
+- [Modelo 721: криптовалюта](https://experty.es/modelo-721-kriptovalyuta-ispaniya)
+- [Tarifa plana для autónomo](https://experty.es/tarifa-plana-avtonomo-ispaniya)
+- [IVA с иностранными клиентами](https://experty.es/iva-avtonomo-inostrannye-klienty)
+- [SL в Испании](https://experty.es/sl-v-ispanii)
+- [Куда инвестировать в Испании](https://experty.es/investitsii-v-ispanii)
+- [Impuesto sobre el Patrimonio (ES)](https://experty.es/impuesto-patrimonio-espana)
+
+## Недвижимость
+- [Аренда жилья в Испании](https://experty.es/arenda-zhilya-v-ispanii)
+- [Как устроен рынок недвижимости](https://experty.es/rynok-nedvizhimosti-v-ispanii)
+- [Как выбрать риелтора в Испании](https://experty.es/kak-vybrat-rieltora-v-ispanii)
+- [Окупасы в Испании](https://experty.es/okupasy-v-ispanii)
+- [Modelo 211: налог при продаже](https://experty.es/modelo-211-ispaniya)
+- [Comunidad de propietarios](https://experty.es/comunidad-de-propietarios-ispanii)
+- [Наследство в Испании](https://experty.es/nasledstvo-v-ispanii)
+
+## Авто и страховка
+- [Водительские права в Испании](https://experty.es/voditelskie-prava-v-ispanii)
+- [Как купить авто в Германии](https://experty.es/kak-kupit-avto-v-germanii)
+- [Страховка в Испании](https://experty.es/strahovoy-agent-na-russkom-v-ispanii)
+
+## Технологии и бизнес
+- [Искусственный интеллект в Испании](https://experty.es/ii-v-ispanii)
+- [Создание сайтов в Испании](https://experty.es/sozdanie-saytov-v-ispanii)
+- [Продвижение сайта в Испании](https://experty.es/prodvizhenie-sayta-v-ispanii)
+- [Заработок на ИИ в Испании](https://experty.es/zarabotok-na-ii-v-ispanii)
+
+## Медицина и здоровье
+- [Медицина в Испании с нуля](https://experty.es/medicina-v-ispanii-s-nulya)
+- [Беременность и роды в Испании](https://experty.es/beremennost-i-rody-v-ispanii)
+- [Доула в Испании](https://experty.es/doula-v-ispanii)
+- [Ребёнок родился в Испании](https://experty.es/grudnoe-vskarmlivanie-v-ispanii)
+- [Педиатр и прививки](https://experty.es/pediatr-i-privivki-v-ispanii)
+- [Стоматология в Испании](https://experty.es/stomatologiya-v-ispanii)
+- [Очки и офтальмолог](https://experty.es/ochki-oftalmolog-v-ispanii)
+- [Чекап, анализы и УЗИ](https://experty.es/chekap-analizy-uzi-v-ispanii)
+- [Лекарства и аптеки](https://experty.es/lekarstva-i-apteki-v-ispanii)
+- [Физиотерапия и лечебный массаж](https://experty.es/fizioterapiya-i-massazh-v-ispanii)
+
+## Дети, язык и психология
+- [Школа и детский сад](https://experty.es/shkola-v-ispanii)
+- [Изучение испанского](https://experty.es/izuchenie-ispanskogo-v-ispanii)
+- [Логопедическая помощь для русскоязычных](https://experty.es/logoped-na-russkom-v-ispanii)
+- [Психологическая помощь для русскоязычных](https://experty.es/psiholog-na-russkom-v-ispanii)
