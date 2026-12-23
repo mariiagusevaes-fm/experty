@@ -104,6 +104,14 @@ button{font-family:var(--sans);cursor:pointer}
 .nav-links a:hover{color:var(--ink)}
 .nav-cta{background:var(--gold);color:var(--ink);border:none;border-radius:4px;padding:10px 22px;font-size:13px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:opacity .2s;white-space:nowrap}
 .nav-cta:hover{opacity:.85}
+.nav-menu-wrap{position:relative;flex-shrink:0}
+.nav-menu-panel{display:none;position:absolute;top:calc(100% + 10px);right:0;background:var(--white);border:1px solid var(--rule);border-radius:12px;box-shadow:0 16px 40px rgba(26,23,20,0.14);padding:8px;min-width:280px;max-width:calc(100vw - 40px);z-index:200}
+.nav-menu-wrap.open .nav-menu-panel{display:block}
+.nav-menu-label{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-light);font-weight:600;padding:8px 12px 4px}
+.nav-menu-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;font-size:13.5px;color:var(--ink-mid);transition:background .15s,color .15s}
+.nav-menu-item:hover{background:var(--bg-alt);color:var(--ink)}
+.nav-menu-item span{font-size:15px;flex-shrink:0}
+.nav-menu-divider{height:1px;background:var(--rule);margin:6px 4px}
 
 /* HERO */
 .hero{padding-top:68px;background:var(--ink);min-height:88vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
@@ -239,7 +247,7 @@ button{font-family:var(--sans);cursor:pointer}
 }
 @media(max-width:390px){
   .hero-title{font-size:30px}
-  .nav-cta{display:none}
+  .nav-menu-wrap{display:none}
 }
 </style>
 <script src="/referral.js" defer></script>
@@ -260,9 +268,40 @@ button{font-family:var(--sans);cursor:pointer}
       <li><a href="/realestate/">Недвижимость</a></li>
       <li><a href="dlya-spetsialistov" style="color:var(--gold);font-weight:600">Я специалист →</a></li>
     </ul>
-    <button class="nav-cta" onclick="document.getElementById('categories').scrollIntoView({behavior:'smooth'})">Найти специалиста</button>
+    <div class="nav-menu-wrap">
+      <button class="nav-cta" onclick="toggleNavMenu(this)">Моя ситуация ▾</button>
+      <div class="nav-menu-panel">
+        <p class="nav-menu-label">Подобрать по ситуации</p>
+        <a href="vnzh-pereezd-i-rabota" class="nav-menu-item"><span>🛂</span>ВНЖ, переезд и работа</a>
+        <a href="nalogi-i-finansy" class="nav-menu-item"><span>💰</span>Налоги и финансы</a>
+        <a href="/realestate/" class="nav-menu-item"><span>🏠</span>Недвижимость</a>
+        <a href="avto-i-strahovka" class="nav-menu-item"><span>🚗</span>Авто и страховка</a>
+        <a href="tehnologii-i-biznes" class="nav-menu-item"><span>💻</span>Технологии и бизнес</a>
+        <a href="medicina-i-zdorovie" class="nav-menu-item"><span>🏥</span>Медицина и здоровье</a>
+        <a href="deti-yazyk-i-psihologiya" class="nav-menu-item"><span>🎒</span>Дети, язык и психология</a>
+        <div class="nav-menu-divider"></div>
+        <a href="#categories" class="nav-menu-item" onclick="document.getElementById('categories').scrollIntoView({behavior:'smooth'})"><span>🇪🇸</span>Все специалисты</a>
+      </div>
+    </div>
   </div>
 </nav>
+
+<script>
+function toggleNavMenu(btn){
+  const wrap = btn.closest('.nav-menu-wrap');
+  const open = wrap.classList.contains('open');
+  document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+  if(!open) wrap.classList.add('open');
+}
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.nav-menu-wrap')){
+    document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+  }
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+});
+</script>
 
 <main>
 
