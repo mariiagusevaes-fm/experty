@@ -194,6 +194,17 @@ button{font-family:var(--sans);cursor:pointer}
   .page-h1{font-size:24px}
   .nav-cta{font-size:11px;padding:8px 12px}
 }
+
+.nav-menu-trigger{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule-mid, rgba(26,23,20,0.18));background:transparent;display:flex;align-items:center;justify-content:center;font-size:15px;cursor:pointer;flex-shrink:0;color:var(--ink-mid, #5C5650);transition:border-color .2s}
+.nav-menu-trigger:hover{border-color:var(--gold);color:var(--ink)}
+.nav-menu-wrap{position:relative;flex-shrink:0}
+.nav-menu-panel{display:none;position:absolute;top:calc(100% + 10px);right:0;background:var(--white, #FFFFFF);border:1px solid var(--rule, rgba(26,23,20,0.10));border-radius:12px;box-shadow:0 16px 40px rgba(26,23,20,0.14);padding:8px;min-width:270px;max-width:calc(100vw - 32px);z-index:200}
+.nav-menu-wrap.open .nav-menu-panel{display:block}
+.nav-menu-label{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-light, #9A9590);font-weight:600;padding:8px 12px 4px}
+.nav-menu-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;font-size:13.5px;color:var(--ink-mid, #5C5650);text-decoration:none;transition:background .15s,color .15s}
+.nav-menu-item:hover{background:var(--bg-alt, #EFEDE9);color:var(--ink)}
+.nav-menu-item span{font-size:15px;flex-shrink:0}
+.nav-menu-divider{height:1px;background:var(--rule, rgba(26,23,20,0.10));margin:6px 4px}
 </style>
 </head>
 <body>
@@ -203,8 +214,41 @@ button{font-family:var(--sans);cursor:pointer}
     <a href="/" class="nav-logo"><span class="nav-logo-text">Experty</span><span class="nav-logo-dot">.</span><span class="nav-logo-es">es</span></a>
     <a href="/" class="nav-back">← Все специалисты</a>
     <button class="nav-cta" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Найти специалиста</button>
-  </div>
+      <div class="nav-menu-wrap">
+      <button class="nav-menu-trigger" onclick="toggleNavMenu(this)" aria-label="Моя ситуация">🧭</button>
+      <div class="nav-menu-panel">
+        <p class="nav-menu-label">Подобрать по ситуации</p>
+        <a href="vnzh-pereezd-i-rabota" class="nav-menu-item"><span>🛂</span>ВНЖ, переезд и работа</a>
+        <a href="nalogi-i-finansy" class="nav-menu-item"><span>💰</span>Налоги и финансы</a>
+        <a href="/realestate/" class="nav-menu-item"><span>🏠</span>Недвижимость</a>
+        <a href="avto-i-strahovka" class="nav-menu-item"><span>🚗</span>Авто и страховка</a>
+        <a href="tehnologii-i-biznes" class="nav-menu-item"><span>💻</span>Технологии и бизнес</a>
+        <a href="medicina-i-zdorovie" class="nav-menu-item"><span>🏥</span>Медицина и здоровье</a>
+        <a href="deti-yazyk-i-psihologiya" class="nav-menu-item"><span>🎒</span>Дети, язык и психология</a>
+        <div class="nav-menu-divider"></div>
+        <a href="/" class="nav-menu-item"><span>🇪🇸</span>Все специалисты</a>
+      </div>
+    </div>
+</div>
 </nav>
+
+<script>
+function toggleNavMenu(btn){
+  const wrap = btn.closest('.nav-menu-wrap');
+  const open = wrap.classList.contains('open');
+  document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+  if(!open) wrap.classList.add('open');
+}
+document.addEventListener('click', function(e){
+  if(!e.target.closest('.nav-menu-wrap')){
+    document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+  }
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') document.querySelectorAll('.nav-menu-wrap.open').forEach(w => w.classList.remove('open'));
+});
+</script>
+
 
 <section class="page-hero">
   <div class="page-hero-inner">
