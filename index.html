@@ -314,7 +314,6 @@ document.addEventListener('keydown', function(e){
       <p class="hero-sub">Проверенные <strong>эксперты</strong> — бухгалтеры, юристы, психологи, мастера красоты и другие. Работают в Испании, на связи здесь и сейчас.</p>
       <div class="hero-actions">
         <button class="btn-gold" onclick="location.href='#categories'">Найти специалиста →</button>
-        <button class="btn-ghost" onclick="location.href='dlya-spetsialistov'">Я специалист</button>
       </div>
     </div>
     <div class="hero-stats">
@@ -700,7 +699,17 @@ document.addEventListener('DOMContentLoaded', function() {
     <h2 class="sec-title">Статьи, которые<br><em>реально помогают</em></h2>
     <p class="sec-sub">Разбираем частые вопросы русскоязычных в Испании — подробно и с проверенными фактами. <span style="color:var(--ink-light);font-size:12px">Обновлено: декабрь 2026.</span></p>
 
-    <h3 class="articles-group-title"><a href="vnzh-pereezd-i-rabota" style="color:inherit">ВНЖ, переезд и работа →</a></h3>
+    <div class="articles-jump-nav">
+      <a href="#group-vnzh">🛂 ВНЖ, переезд, работа</a>
+      <a href="#group-nalogi">💰 Налоги и финансы</a>
+      <a href="#group-nedvizhimost">🏠 Недвижимость</a>
+      <a href="#group-avto">🚗 Авто и страховка</a>
+      <a href="#group-tech">💻 Технологии и бизнес</a>
+      <a href="#group-medicina">🏥 Медицина и здоровье</a>
+      <a href="#group-deti">🎒 Дети, язык, психология</a>
+    </div>
+
+    <h3 class="articles-group-title" id="group-vnzh"><a href="vnzh-pereezd-i-rabota" style="color:inherit">ВНЖ, переезд и работа →</a></h3>
     <p class="articles-sub-label">Резидентство и гражданство</p>
     <div class="articles-grid articles-grid-featured">
       <a href="vnzh-v-ispanii" class="article-card article-card-featured">
@@ -736,7 +745,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </a>
     </div>
 
-    <h3 class="articles-group-title"><a href="nalogi-i-finansy" style="color:inherit">Налоги и финансы →</a></h3>
+    <h3 class="articles-group-title" id="group-nalogi"><a href="nalogi-i-finansy" style="color:inherit">Налоги и финансы →</a></h3>
     <div class="articles-grid">
       <a href="perevod-deneg-v-ispaniyu" class="article-card">
         <span class="article-card-icon">💶</span>
@@ -785,7 +794,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </a>
     </div>
 
-    <h3 class="articles-group-title"><a href="/realestate/" style="color:inherit">Недвижимость →</a></h3>
+    <h3 class="articles-group-title" id="group-nedvizhimost"><a href="/realestate/" style="color:inherit">Недвижимость →</a></h3>
     <div class="articles-grid">
       <a href="arenda-zhilya-v-ispanii" class="article-card">
         <span class="article-card-icon">🏠</span>
@@ -832,7 +841,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <a href="/realestate/" class="btn-gold" style="display:inline-block;text-decoration:none;flex-shrink:0">Полный сервис по недвижимости →</a>
     </div>
 
-    <h3 class="articles-group-title"><a href="avto-i-strahovka" style="color:inherit">Авто и страховка →</a></h3>
+    <h3 class="articles-group-title" id="group-avto"><a href="avto-i-strahovka" style="color:inherit">Авто и страховка →</a></h3>
     <div class="articles-grid">
       <a href="voditelskie-prava-v-ispanii" class="article-card">
         <span class="article-card-icon">🚗</span>
@@ -851,7 +860,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </a>
     </div>
 
-    <h3 class="articles-group-title"><a href="tehnologii-i-biznes" style="color:inherit">Технологии и бизнес →</a></h3>
+    <h3 class="articles-group-title" id="group-tech"><a href="tehnologii-i-biznes" style="color:inherit">Технологии и бизнес →</a></h3>
     <div class="articles-grid">
       <a href="ii-v-ispanii" class="article-card">
         <span class="article-card-icon">⚖️</span>
@@ -875,7 +884,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </a>
     </div>
 
-    <h3 class="articles-group-title"><a href="medicina-i-zdorovie" style="color:inherit">Медицина и здоровье →</a></h3>
+    <h3 class="articles-group-title" id="group-medicina"><a href="medicina-i-zdorovie" style="color:inherit">Медицина и здоровье →</a></h3>
     <p class="articles-sub-label">Общая медицина</p>
     <div class="articles-grid">
       <a href="medicina-v-ispanii-s-nulya" class="article-card">
@@ -941,7 +950,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </a>
     </div>
 
-    <h3 class="articles-group-title"><a href="deti-yazyk-i-psihologiya" style="color:inherit">Дети, язык и психология →</a></h3>
+    <h3 class="articles-group-title" id="group-deti"><a href="deti-yazyk-i-psihologiya" style="color:inherit">Дети, язык и психология →</a></h3>
     <div class="articles-grid">
       <a href="shkola-v-ispanii" class="article-card">
         <span class="article-card-icon">🎒</span>
@@ -993,7 +1002,12 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 <style>
-.articles-group-title{font-family:var(--serif);font-size:18px;font-weight:500;color:var(--ink);margin:40px 0 16px}
+.articles-group-title{font-family:var(--serif);font-size:18px;font-weight:500;color:var(--ink);margin:40px 0 16px;scroll-margin-top:126px}
+.articles-jump-nav{position:sticky;top:68px;z-index:40;background:rgba(247,245,242,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);margin:0 -48px 32px;padding:14px 48px;display:flex;gap:8px;overflow-x:auto}
+.articles-jump-nav a{display:inline-flex;align-items:center;gap:6px;background:var(--white);border:1px solid var(--rule-mid);border-radius:100px;padding:7px 16px;font-size:12.5px;color:var(--ink-mid);white-space:nowrap;flex-shrink:0;transition:all .2s}
+.articles-jump-nav a:hover{border-color:var(--gold);color:var(--ink)}
+@media(max-width:1280px){.articles-jump-nav{margin:0 -32px 32px;padding:14px 32px}}
+@media(max-width:768px){.articles-jump-nav{margin:0 -20px 24px;padding:12px 20px}}
 .articles-sub-label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:24px 0 10px}
 .articles-sub-label:first-of-type{margin-top:4px}
 .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:8px}
@@ -1040,6 +1054,15 @@ document.addEventListener('DOMContentLoaded', function() {
   </div>
 </section>
 
+<!-- CTA -->
+<div class="cta-banner">
+  <h2>Нашли, что искали?<br><em>Свяжитесь прямо сейчас</em></h2>
+  <p>Первая консультация у большинства специалистов — бесплатная. Напишите и убедитесь сами.</p>
+  <div class="cta-actions">
+    <button class="btn-gold" onclick="location.href='#categories'">Найти специалиста →</button>
+  </div>
+</div>
+
 <!-- FOR SPECIALISTS (compact) -->
 <section class="sec sec-alt" id="for-specialists">
   <div class="sec-inner">
@@ -1057,15 +1080,6 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
 </section>
-
-<!-- CTA -->
-<div class="cta-banner">
-  <h2>Нашли, что искали?<br><em>Свяжитесь прямо сейчас</em></h2>
-  <p>Первая консультация у большинства специалистов — бесплатная. Напишите и убедитесь сами.</p>
-  <div class="cta-actions">
-    <button class="btn-gold" onclick="location.href='#categories'">Найти специалиста →</button>
-  </div>
-</div>
 
 </main>
 
