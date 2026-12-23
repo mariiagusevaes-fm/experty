@@ -254,8 +254,9 @@ button{font-family:var(--sans);cursor:pointer}
       <span class="nav-logo-es">es</span>
     </a>
     <ul class="nav-links">
-      <li><a href="#categories">Специалисты</a></li>
       <li><a href="#how">Как работает</a></li>
+      <li><a href="#categories">Специалисты</a></li>
+      <li><a href="#articles">Статьи</a></li>
       <li><a href="/realestate/">Недвижимость</a></li>
       <li><a href="dlya-spetsialistov" style="color:var(--gold);font-weight:600">Я специалист →</a></li>
     </ul>
@@ -293,6 +294,32 @@ button{font-family:var(--sans);cursor:pointer}
       <div class="hero-stat">
         <div class="hero-stat-num">€0</div>
         <div class="hero-stat-label">Бесплатно для<br>клиентов</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sec" id="how">
+  <div class="sec-inner">
+    <div class="sec-label">Как это работает</div>
+    <h2 class="sec-title">Просто и<br><em>понятно</em></h2>
+    <p class="sec-sub">Никаких регистраций и лишних шагов — найдите специалиста и свяжитесь с ним напрямую.</p>
+    <div class="how-grid">
+      <div class="how-item">
+        <div class="how-num">01</div>
+        <h3>Выберите специалиста</h3>
+        <p>Выберите нужную категорию и прочитайте о специалисте — опыт, услуги, цены. Всё прозрачно и на русском языке.</p>
+      </div>
+      <div class="how-item">
+        <div class="how-num">02</div>
+        <h3>Свяжитесь напрямую</h3>
+        <p>Напишите в WhatsApp или Telegram прямо со страницы специалиста. Никаких посредников — общаетесь напрямую.</p>
+      </div>
+      <div class="how-item">
+        <div class="how-num">03</div>
+        <h3>Получите помощь</h3>
+        <p>Первая консультация у большинства специалистов бесплатная. Без языкового барьера, без недопонимания.</p>
       </div>
     </div>
   </div>
@@ -564,20 +591,6 @@ button{font-family:var(--sans);cursor:pointer}
   </div>
 </section>
 
-<!-- НЕДВИЖИМОСТЬ ПОД КЛЮЧ -->
-<section class="sec sec-alt">
-  <div class="sec-inner">
-    <div style="background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap">
-      <div style="max-width:620px">
-        <div class="sec-label" style="margin-bottom:8px">Недвижимость под ключ</div>
-        <h3 style="font-family:var(--serif);font-size:clamp(20px,2.4vw,26px);font-weight:400;color:var(--ink);margin-bottom:8px;letter-spacing:-.01em">Нужен не просто риелтор, а весь переезд под ключ?</h3>
-        <p style="font-size:14px;color:var(--ink-mid);line-height:1.7">Покупка, продажа, аренда, инвестиции и релокация — один координатор, а за ним команда: риелтор, юрист, бухгалтер.</p>
-      </div>
-      <a href="/realestate/" class="btn-gold" style="display:inline-block;text-decoration:none;flex-shrink:0">Полный сервис по недвижимости →</a>
-    </div>
-  </div>
-</section>
-
 <style>
 .cat-btn{background:var(--white);border:1px solid var(--rule-mid);border-radius:100px;padding:8px 18px;font-size:13px;color:var(--ink-mid);cursor:pointer;transition:all .2s;font-family:var(--sans);white-space:nowrap}
 .cat-btn:hover{border-color:var(--gold);color:var(--ink)}
@@ -648,7 +661,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <h2 class="sec-title">Статьи, которые<br><em>реально помогают</em></h2>
     <p class="sec-sub">Разбираем частые вопросы русскоязычных в Испании — подробно и с проверенными фактами. <span style="color:var(--ink-light);font-size:12px">Обновлено: декабрь 2026.</span></p>
 
-    <h3 class="articles-group-title">ВНЖ, переезд и работа</h3>
+    <h3 class="articles-group-title"><a href="vnzh-pereezd-i-rabota" style="color:inherit">ВНЖ, переезд и работа →</a></h3>
     <p class="articles-sub-label">Резидентство и гражданство</p>
     <div class="articles-grid articles-grid-featured">
       <a href="vnzh-v-ispanii" class="article-card article-card-featured">
@@ -770,6 +783,14 @@ document.addEventListener('DOMContentLoaded', function() {
         <h3 class="article-card-title">Наследство в Испании</h3>
         <p class="article-card-desc">Почему место жительства важнее гражданства и что такое легитима</p>
       </a>
+    </div>
+    <div style="background:var(--white);border:1px solid var(--rule);border-radius:16px;padding:32px 36px;margin:28px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap">
+      <div style="max-width:620px">
+        <div class="sec-label" style="margin-bottom:8px">Недвижимость под ключ</div>
+        <h3 style="font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);font-weight:400;color:var(--ink);margin-bottom:8px;letter-spacing:-.01em">Нужен не просто риелтор, а весь переезд под ключ?</h3>
+        <p style="font-size:14px;color:var(--ink-mid);line-height:1.7">Покупка, продажа, аренда, инвестиции и релокация — один координатор, а за ним команда: риелтор, юрист, бухгалтер.</p>
+      </div>
+      <a href="/realestate/" class="btn-gold" style="display:inline-block;text-decoration:none;flex-shrink:0">Полный сервис по недвижимости →</a>
     </div>
 
     <h3 class="articles-group-title"><a href="avto-i-strahovka" style="color:inherit">Авто и страховка →</a></h3>
@@ -958,32 +979,6 @@ document.addEventListener('DOMContentLoaded', function() {
 @media(max-width:600px){.whats-new-item{flex-wrap:wrap;gap:4px 14px}.whats-new-arrow{display:none}}
 @media(max-width:768px){.articles-grid{grid-template-columns:1fr;gap:10px}.article-card{padding:18px 16px}}
 </style>
-
-<!-- HOW IT WORKS -->
-<section class="sec" id="how">
-  <div class="sec-inner">
-    <div class="sec-label">Как это работает</div>
-    <h2 class="sec-title">Просто и<br><em>понятно</em></h2>
-    <p class="sec-sub">Никаких регистраций и лишних шагов — найдите специалиста и свяжитесь с ним напрямую.</p>
-    <div class="how-grid">
-      <div class="how-item">
-        <div class="how-num">01</div>
-        <h3>Выберите специалиста</h3>
-        <p>Выберите нужную категорию и прочитайте о специалисте — опыт, услуги, цены. Всё прозрачно и на русском языке.</p>
-      </div>
-      <div class="how-item">
-        <div class="how-num">02</div>
-        <h3>Свяжитесь напрямую</h3>
-        <p>Напишите в WhatsApp или Telegram прямо со страницы специалиста. Никаких посредников — общаетесь напрямую.</p>
-      </div>
-      <div class="how-item">
-        <div class="how-num">03</div>
-        <h3>Получите помощь</h3>
-        <p>Первая консультация у большинства специалистов бесплатная. Без языкового барьера, без недопонимания.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- FAQ -->
 <section class="sec" id="faq">
