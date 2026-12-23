@@ -385,13 +385,16 @@ button{font-family:var(--sans);cursor:pointer}
 .nav-menu-item:hover{background:var(--bg-alt, #EFEDE9);color:var(--ink)}
 .nav-menu-item span{font-size:15px;flex-shrink:0}
 .nav-menu-divider{height:1px;background:var(--rule, rgba(26,23,20,0.10));margin:6px 4px}
+
+@media(max-width:480px){
+  .nav-inner{flex-wrap:wrap;height:auto;row-gap:8px;padding-top:10px;padding-bottom:10px}
+}
 </style>
 </head>
 <body>
 <nav class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-logo"><span class="nav-logo-text">Experty</span><span class="nav-logo-dot">.</span><span class="nav-logo-es">es</span></a>
-    <a href="/" style="font-size:13px;color:var(--ink-light)">← Все специалисты</a>
     <a href="/realestate/" style="font-size:13px;color:var(--ink-light);white-space:nowrap">Недвижимость</a>
     <button class="nav-cta" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Смотреть психологов</button>
       <div class="nav-menu-wrap">
