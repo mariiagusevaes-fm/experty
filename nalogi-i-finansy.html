@@ -125,6 +125,20 @@ button{font-family:var(--sans);cursor:pointer}
 .specialist-pointer-icon{font-size:30px;margin-bottom:10px}
 .specialist-pointer-card h3{font-family:var(--serif);font-size:15px;font-weight:500;margin-bottom:6px;color:var(--ink)}
 .specialist-pointer-card p{font-size:12.5px;color:var(--ink-light);line-height:1.5}
+.spec-group{margin-bottom:24px}
+.spec-group:last-child{margin-bottom:0}
+.spec-group-title{font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);margin-bottom:10px}
+.spec-group-list{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.spec-card{display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;border-top:1px solid var(--rule);transition:background .15s}
+.spec-card:first-child{border-top:none}
+.spec-card:hover{background:var(--bg-alt)}
+.spec-ava{width:38px;height:38px;border-radius:50%;background:rgba(200,169,110,0.15);display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.spec-body{min-width:0;flex:1}
+.spec-name{font-family:var(--serif);font-size:14px;font-weight:500;color:var(--ink);line-height:1.3}
+.spec-role{font-size:11px;color:var(--gold);font-weight:600;margin:1px 0}
+.spec-loc{font-size:11px;color:var(--ink-light)}
+.spec-arrow{color:var(--gold);font-size:16px;flex-shrink:0}
+.spec-viewall{display:block;padding:11px 16px;font-size:12px;color:var(--gold);font-weight:600;border-top:1px solid var(--rule);text-decoration:none}
 .cta-banner{background:var(--ink);padding:64px 48px;text-align:center}
 .cta-banner h2{font-family:var(--serif);font-size:clamp(24px,3vw,40px);font-weight:400;color:var(--bg);margin-bottom:10px}
 .cta-banner h2 em{font-style:italic;color:var(--gold)}
@@ -195,7 +209,7 @@ button{font-family:var(--sans);cursor:pointer}
   .nav-cta{font-size:11px;padding:8px 12px}
 }
 
-.nav-menu-trigger{width:34px;height:34px;border-radius:50%;border:1px solid var(--rule-mid, rgba(26,23,20,0.18));background:transparent;display:flex;align-items:center;justify-content:center;font-size:15px;cursor:pointer;flex-shrink:0;color:var(--ink-mid, #5C5650);transition:border-color .2s}
+.nav-menu-trigger{background:transparent;border:1px solid var(--rule-mid, rgba(26,23,20,0.18));border-radius:100px;padding:7px 14px;font-size:12.5px;font-weight:500;color:var(--ink-mid, #5C5650);cursor:pointer;white-space:nowrap;flex-shrink:0;transition:border-color .2s,color .2s}
 .nav-menu-trigger:hover{border-color:var(--gold);color:var(--ink)}
 .nav-menu-wrap{position:relative;flex-shrink:0}
 .nav-menu-panel{display:none;position:absolute;top:calc(100% + 10px);right:0;background:var(--white, #FFFFFF);border:1px solid var(--rule, rgba(26,23,20,0.10));border-radius:12px;box-shadow:0 16px 40px rgba(26,23,20,0.14);padding:8px;min-width:270px;max-width:calc(100vw - 32px);z-index:200}
@@ -218,7 +232,7 @@ button{font-family:var(--sans);cursor:pointer}
     <a href="/" class="nav-logo"><span class="nav-logo-text">Experty</span><span class="nav-logo-dot">.</span><span class="nav-logo-es">es</span></a>
     <button class="nav-cta" onclick="document.getElementById('specialists').scrollIntoView({behavior:'smooth'})">Найти специалиста</button>
       <div class="nav-menu-wrap">
-      <button class="nav-menu-trigger" onclick="toggleNavMenu(this)" aria-label="Моя ситуация">🧭</button>
+      <button class="nav-menu-trigger" onclick="toggleNavMenu(this)">Меню ▾</button>
       <div class="nav-menu-panel">
         <p class="nav-menu-label">Подобрать по ситуации</p>
         <a href="vnzh-pereezd-i-rabota" class="nav-menu-item"><span>🛂</span>ВНЖ, переезд и работа</a>
@@ -380,17 +394,39 @@ document.addEventListener('keydown', function(e){
     <div class="sec-label">Специалисты платформы</div>
     <h2 class="sec-title">Кто помогает<br><em>с конкретной ситуацией</em></h2>
     <p class="sec-sub">Статьи объясняют логику, но декларацию, регистрацию или сделку лучше вести со специалистом.</p>
-    <div class="specialists-pointer-grid">
-      <a href="buhgalter" class="specialist-pointer-card">
-        <div class="specialist-pointer-icon">📊</div>
-        <h3>Бухгалтер</h3>
-        <p>Декларации, autónomo, SL, повседневная налоговая отчётность</p>
-      </a>
-      <a href="finansoviy-konsultant" class="specialist-pointer-card">
-        <div class="specialist-pointer-icon">💰</div>
-        <h3>Финансовый консультант</h3>
-        <p>Инвестиции, брокерские счета, налоговое планирование</p>
-      </a>
+    <div class="spec-group">
+      <h3 class="spec-group-title">📊 Бухгалтер · декларации и autónomo</h3>
+      <div class="spec-group-list">
+        <a href="gusev-maksim" class="spec-card">
+          <span class="spec-ava">📊</span>
+          <div class="spec-body"><div class="spec-name">Максим Гусев</div><div class="spec-role">Бухгалтер · финансовый консультант</div><div class="spec-loc">📍 Испания · онлайн</div></div>
+          <span class="spec-arrow">→</span>
+        </a>
+        <a href="birukova-anna" class="spec-card">
+          <span class="spec-ava">🪪</span>
+          <div class="spec-body"><div class="spec-name">Анна Бирюкова</div><div class="spec-role">Gestora administrativa · нерезиденты</div><div class="spec-loc">📍 Alicante · онлайн</div></div>
+          <span class="spec-arrow">→</span>
+        </a>
+        <a href="buhgalter" class="spec-viewall">Все бухгалтеры →</a>
+      </div>
+    </div>
+    <div class="spec-group">
+      <h3 class="spec-group-title">💰 Финансовый консультант · инвестиции</h3>
+      <div class="spec-group-list">
+        <a href="gusev-maksim" class="spec-card">
+          <span class="spec-ava">💰</span>
+          <div class="spec-body"><div class="spec-name">Максим Гусев</div><div class="spec-role">Финансовый консультант · Бухгалтер</div><div class="spec-loc">📍 Барселона</div></div>
+          <span class="spec-arrow">→</span>
+        </a>
+        <a href="peretiazhko-maksim" class="spec-card">
+          <span class="spec-ava">💰</span>
+          <div class="spec-body"><div class="spec-name">Максим Перетяжко</div><div class="spec-role">Инвестиционный консультант · 18+ лет</div><div class="spec-loc">🌍 Испания · онлайн</div></div>
+          <span class="spec-arrow">→</span>
+        </a>
+        <a href="finansoviy-konsultant" class="spec-viewall">Все финансовые консультанты →</a>
+      </div>
+    </div>
+    <div class="specialists-pointer-grid" style="margin-top:0;grid-template-columns:1fr;max-width:360px">
       <a href="kuplya-prodazha-biznesa" class="specialist-pointer-card">
         <div class="specialist-pointer-icon">🤝</div>
         <h3>Купля-продажа бизнеса</h3>
