@@ -962,6 +962,15 @@
   </url>
 
   <url>
+    <loc>https://experty.es/tehnologii-i-biznes</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://experty.es/tehnologii-i-biznes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://experty.es/tehnologii-i-biznes"/>
+  </url>
+
+  <url>
     <loc>https://experty.es/perevod-deneg-v-ispaniyu</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
